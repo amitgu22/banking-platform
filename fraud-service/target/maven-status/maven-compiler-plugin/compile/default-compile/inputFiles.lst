@@ -1,0 +1,7 @@
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/FraudServiceApplication.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/dto/FraudEvent.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/dto/PaymentEvent.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/entity/FraudRecord.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/repository/FraudRecordRepository.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/service/FraudProducer.java
+/workspaces/banking-platform/fraud-service/src/main/java/com/bank/fraud/service/FraudService.java

@@ -1,0 +1,5 @@
+/workspaces/banking-platform/audit-service/src/main/java/com/bank/audit/AuditServiceApplication.java
+/workspaces/banking-platform/audit-service/src/main/java/com/bank/audit/dto/PaymentEvent.java
+/workspaces/banking-platform/audit-service/src/main/java/com/bank/audit/entity/AuditRecord.java
+/workspaces/banking-platform/audit-service/src/main/java/com/bank/audit/repository/AuditRecordRepository.java
+/workspaces/banking-platform/audit-service/src/main/java/com/bank/audit/service/AuditService.java

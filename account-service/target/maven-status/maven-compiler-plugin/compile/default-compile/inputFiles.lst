@@ -1,0 +1,10 @@
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/AccountServiceApplication.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/client/CustomerClient.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/controller/AccountController.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/dto/AccountRequest.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/dto/AccountResponse.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/dto/BalanceResponse.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/dto/CustomerResponse.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/entity/Account.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/repository/AccountRepository.java
+/workspaces/banking-platform/account-service/src/main/java/com/bank/account/service/AccountService.java

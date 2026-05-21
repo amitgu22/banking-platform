@@ -1,0 +1,5 @@
+com/bank/notification/service/NotificationService.class
+com/bank/notification/dto/FraudEvent.class
+com/bank/notification/NotificationServiceApplication.class
+com/bank/notification/entity/NotificationRecord.class
+com/bank/notification/repository/NotificationRecordRepository.class

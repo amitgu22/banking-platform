@@ -1,0 +1,5 @@
+/workspaces/banking-platform/notification-service/src/main/java/com/bank/notification/NotificationServiceApplication.java
+/workspaces/banking-platform/notification-service/src/main/java/com/bank/notification/dto/FraudEvent.java
+/workspaces/banking-platform/notification-service/src/main/java/com/bank/notification/entity/NotificationRecord.java
+/workspaces/banking-platform/notification-service/src/main/java/com/bank/notification/repository/NotificationRecordRepository.java
+/workspaces/banking-platform/notification-service/src/main/java/com/bank/notification/service/NotificationService.java

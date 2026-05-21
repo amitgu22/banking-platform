@@ -1,0 +1,7 @@
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/CustomerServiceApplication.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/controller/CustomerController.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/dto/CustomerRequest.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/dto/CustomerResponse.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/entity/Customer.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/repository/CustomerRepository.java
+/workspaces/banking-platform/customer-service/src/main/java/com/bank/customer/service/CustomerService.java

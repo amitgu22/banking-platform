@@ -1,0 +1,11 @@
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/PaymentServiceApplication.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/client/AccountClient.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/controller/PaymentController.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/dto/AccountResponse.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/dto/PaymentEvent.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/dto/PaymentRequest.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/dto/PaymentResponse.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/entity/PaymentTransaction.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/repository/PaymentTransactionRepository.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/service/PaymentProducer.java
+/workspaces/banking-platform/payment-service/src/main/java/com/bank/payment/service/PaymentService.java

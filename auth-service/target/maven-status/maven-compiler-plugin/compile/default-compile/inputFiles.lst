@@ -1,0 +1,10 @@
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/AuthServiceApplication.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/controller/AuthController.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/dto/LoginRequest.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/dto/LoginResponse.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/dto/RegisterRequest.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/entity/User.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/repository/UserRepository.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/security/JwtUtil.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/security/SecurityConfig.java
+/workspaces/banking-platform/auth-service/src/main/java/com/bank/authservice/service/AuthService.java

@@ -1,0 +1,7 @@
+com/bank/fraud/dto/FraudEvent.class
+com/bank/fraud/FraudServiceApplication.class
+com/bank/fraud/repository/FraudRecordRepository.class
+com/bank/fraud/service/FraudProducer.class
+com/bank/fraud/service/FraudService.class
+com/bank/fraud/entity/FraudRecord.class
+com/bank/fraud/dto/PaymentEvent.class

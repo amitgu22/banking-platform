@@ -1,0 +1,23 @@
+server:
+  port: 8087
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: auth
+          uri: http://auth-service:8080
+          predicates:
+            - Path=/api/auth/**
+        - id: customer
+          uri: http://customer-service:8081
+          predicates:
+            - Path=/api/customers/**
+        - id: account
+          uri: http://account-service:8082
+          predicates:
+            - Path=/api/accounts/**
+        - id: payment
+          uri: http://payment-service:8083
+          predicates:
+            - Path=/api/payments/**
